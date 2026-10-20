@@ -2,11 +2,11 @@
 
 @section ('content')
 <div class ="text-center">
-        <h2>{{$berita["JUDUL"]}}</h2>
-        <h5>Penulis : {{$berita["PENULIS"]}}</h5>
+        <h2>{{$berita["judul"]}}</h2>
+        <h5>Penulis : {{$berita["penulis"]}}</h5>
 </div>
 <div class = "text-justify">
-    <p>{{$berita["KONTEN"]}}</p>
+    <p>{{$berita["konten"]}}</p>
 </div>
 
 <a href ="/berita"> KEMBALI </a>
