@@ -5,7 +5,14 @@
 <div class="container align-center mt-4 mb-4 text-center"> 
     <h3>Data Mahasiswa</h3>
 </div>
-<button type="button" class="btn-solid theme-success">Tambah</button>
+<a href="/tambahmahasiswa" type="button" class="btn-solid theme-success">Tambah</a>
+
+@if (session('success'))
+<div class="alert theme-success" role="alert">
+  <p>{{ session('success') }}</p>
+</div>
+@endif
+
 <div class="border rounded overflow-hidden">
   <table class="table table-striped mb-0">
      <thead>
