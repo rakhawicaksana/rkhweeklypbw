@@ -31,7 +31,7 @@
     <?php $no = 1 ?>
     @foreach ($datas as $data)
     <tr>
-      <td>{{$no}}</td>
+      <td>{{$no++}}</td>
       <td>{{$data->nama}}</td>
       <td>{{$data->nim}}</td>
       <td>{{$data->prodi}}</td>
@@ -39,9 +39,9 @@
       <td>{{$data->nohp}}</td>
       <td>{{$data->foto}}</td>
       <td>
-        <button type="button" class="btn-solid theme-primary">Edit</button>
+        <a href="/tampildata/{{ $data->id }}" type="button" class="btn-solid theme-primary">Edit</a>
        
-        <button type="button" class="btn-solid theme-danger">Hapus</button>
+        <a href="/hapusdata/{{ $data->id }}" type="button" class="btn-solid theme-danger" onclick="return confirm('Yakin?')">Hapus</a>
 
     </td>
 
